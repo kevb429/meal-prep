@@ -1217,6 +1217,132 @@
     "Bake until the salmon flakes with a fork, 10 to 12 min.",
     "Cut the other lemon into wedges. Top with dill and parsley and serve with the wedges. Leftovers keep 1 to 3 days in the fridge."
    ]
+  },
+  "roasted-red-pepper-bolognese": {
+   "name": "Roasted Red Pepper Bolognese",
+   "kinds": [
+    "dinner"
+   ],
+   "serves": "8",
+   "src": "Cookbook page (stovetop method)",
+   "ings": [
+    {
+     "a": 2,
+     "u": "Tbsp",
+     "n": "olive oil",
+     "note": "extra-virgin"
+    },
+    {
+     "a": 3,
+     "u": "",
+     "n": "shallot",
+     "note": "medium, chopped"
+    },
+    {
+     "a": 2,
+     "u": "",
+     "n": "red bell peppers",
+     "note": "seeded and thinly sliced"
+    },
+    {
+     "a": 6,
+     "u": "clove",
+     "n": "garlic",
+     "note": "finely chopped or grated"
+    },
+    {
+     "a": 1,
+     "u": "lb",
+     "n": "lean ground beef",
+     "note": "or lamb or chicken"
+    },
+    {
+     "a": 0.75,
+     "u": "lb",
+     "n": "ground turkey",
+     "note": "in place of the spicy chicken sausage"
+    },
+    {
+     "a": 2,
+     "u": "Tbsp",
+     "n": "dried oregano",
+     "note": ""
+    },
+    {
+     "a": 2,
+     "u": "Tbsp",
+     "n": "dried basil",
+     "note": ""
+    },
+    {
+     "a": 0,
+     "u": "",
+     "n": "salt",
+     "note": "pink Himalayan"
+    },
+    {
+     "a": 0,
+     "u": "",
+     "n": "black pepper",
+     "note": "freshly ground"
+    },
+    {
+     "a": 0,
+     "u": "",
+     "n": "red pepper flakes",
+     "note": ""
+    },
+    {
+     "a": 1,
+     "u": "jar",
+     "n": "roasted red peppers",
+     "note": "16 oz, drained"
+    },
+    {
+     "a": 1,
+     "u": "can",
+     "n": "tomato paste",
+     "note": "6 oz can or 4.5 oz tube"
+    },
+    {
+     "a": 2,
+     "u": "",
+     "n": "fresh thyme",
+     "note": "sprigs"
+    },
+    {
+     "a": 0.33,
+     "u": "cup",
+     "n": "parmesan",
+     "note": "grated"
+    },
+    {
+     "a": 1,
+     "u": "lb",
+     "n": "rigatoni",
+     "note": "or pasta of your choice"
+    },
+    {
+     "a": 8,
+     "u": "oz",
+     "n": "burrata",
+     "note": "room temperature"
+    },
+    {
+     "a": 0,
+     "u": "",
+     "n": "fresh basil",
+     "note": "for serving"
+    }
+   ],
+   "steps": [
+    "Heat the oil in a large Dutch oven over medium-high. Cook the shallots and bell peppers, stirring, until soft, about 5 min.",
+    "Add garlic, beef, ground turkey, oregano and dried basil. Season with salt, pepper and chili flakes. Brown, breaking up the meat, about 10 min.",
+    "Meanwhile, blend the roasted red peppers and tomato paste until smooth, about 30 seconds.",
+    "Add the puree, 2 cups water and the thyme. Season, stir, cover, and cook on medium-low about 3 hours, stirring now and then.",
+    "Remove the thyme and stir in the parmesan. If the sauce is thin, simmer uncovered 20 to 30 min more.",
+    "Cook the rigatoni in salted water and drain. Toss with the sauce, then top bowls with burrata and fresh basil."
+   ]
   }
  },
  "items": {
@@ -1266,6 +1392,34 @@
   },
   "salmon fillets": {
    "s": "meat",
+   "c": false
+  },
+  "roasted red peppers": {
+   "s": "pantry",
+   "c": true
+  },
+  "tomato paste": {
+   "s": "pantry",
+   "c": true
+  },
+  "rigatoni": {
+   "s": "pantry",
+   "c": true
+  },
+  "fresh thyme": {
+   "s": "produce",
+   "c": false
+  },
+  "fresh basil": {
+   "s": "produce",
+   "c": false
+  },
+  "burrata": {
+   "s": "dairy",
+   "c": false
+  },
+  "red bell peppers": {
+   "s": "produce",
    "c": false
   }
  },
