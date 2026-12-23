@@ -1,74 +1,74 @@
 {
  "recipes": {
   "baked-chicken-meatballs": {
-   "name": "Baked Chicken Meatballs",
-   "kinds": [
-    "dinner"
-   ],
-   "serves": "2",
-   "src": "Your recipe, halved to 2 servings",
    "ings": [
     {
      "a": 1,
-     "u": "lb",
      "n": "ground chicken",
-     "note": ""
+     "note": "",
+     "u": "lb"
     },
     {
      "a": 1,
-     "u": "",
      "n": "eggs",
-     "note": "beaten"
+     "note": "beaten",
+     "u": ""
     },
     {
      "a": 0.5,
-     "u": "cup",
      "n": "breadcrumbs",
-     "note": ""
+     "note": "",
+     "u": "cup"
     },
     {
      "a": 0.5,
-     "u": "cup",
      "n": "parmesan",
-     "note": "grated, or as much as you like"
+     "note": "grated, or as much as you like",
+     "u": "cup"
     },
     {
      "a": 0,
-     "u": "",
      "n": "salt",
-     "note": "to taste"
+     "note": "to taste",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "black pepper",
-     "note": "to taste"
+     "note": "to taste",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "dried basil",
-     "note": "to taste"
+     "note": "to taste",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "dried oregano",
-     "note": "to taste"
+     "note": "to taste",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "dried parsley",
-     "note": "to taste"
+     "note": "to taste",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "dried dill",
-     "note": "to taste"
+     "note": "to taste",
+     "u": ""
     }
    ],
+   "kinds": [
+    "dinner"
+   ],
+   "name": "Baked Chicken Meatballs",
+   "serves": "2",
+   "src": "Your recipe, halved to 2 servings",
    "steps": [
     "Heat the oven to 425°F and line a baking tray with parchment paper.",
     "In a large bowl, mix the ground chicken, beaten egg, breadcrumbs, parmesan, salt, pepper, basil, oregano, parsley and dill with a spoon or your hands.",
@@ -77,86 +77,86 @@
    ]
   },
   "brussels-sausage-pasta": {
-   "name": "Shredded Brussels Sprout Pasta with Spicy Sausage",
-   "kinds": [
-    "dinner"
-   ],
-   "serves": "",
-   "src": "Recipe binder",
    "ings": [
     {
      "a": 2,
-     "u": "tsp",
      "n": "olive oil",
-     "note": "divided"
+     "note": "divided",
+     "u": "tsp"
     },
     {
      "a": 0.5,
-     "u": "lb",
      "n": "hot italian sausage",
-     "note": "casings removed"
+     "note": "casings removed",
+     "u": "lb"
     },
     {
      "a": 3,
-     "u": "cup",
      "n": "shredded brussels sprouts",
-     "note": "2 to 3 cups"
+     "note": "2 to 3 cups",
+     "u": "cup"
     },
     {
      "a": 3,
-     "u": "clove",
      "n": "garlic",
-     "note": "minced"
+     "note": "minced",
+     "u": "clove"
     },
     {
      "a": 0,
-     "u": "",
      "n": "red pepper flakes",
-     "note": "to taste"
+     "note": "to taste",
+     "u": ""
     },
     {
      "a": 0.5,
-     "u": "lb",
      "n": "spaghetti",
-     "note": ""
+     "note": "",
+     "u": "lb"
     },
     {
      "a": 0,
-     "u": "",
      "n": "salt",
-     "note": "to taste"
+     "note": "to taste",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "black pepper",
-     "note": "to taste"
+     "note": "to taste",
+     "u": ""
     },
     {
      "a": 0.5,
-     "u": "cup",
      "n": "parmesan",
-     "note": "freshly grated, plus more to serve"
+     "note": "freshly grated, plus more to serve",
+     "u": "cup"
     },
     {
      "a": 0.5,
-     "u": "",
      "n": "lemon",
-     "note": "juiced"
+     "note": "juiced",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "breadcrumbs",
-     "note": "toasted, to serve"
+     "note": "toasted, to serve",
+     "u": ""
     },
     {
      "a": 4,
-     "u": "cup",
      "n": "baby spinach",
-     "note": "3 to 4 cups"
+     "note": "3 to 4 cups",
+     "u": "cup"
     }
    ],
+   "kinds": [
+    "dinner"
+   ],
+   "name": "Shredded Brussels Sprout Pasta with Spicy Sausage",
+   "serves": "",
+   "src": "Recipe binder",
    "steps": [
     "Heat 1 tsp oil over medium-high. Brown and crumble the sausage until cooked through, about 6 min. Set aside.",
     "Same pot: 1 tsp oil, drop to medium, cook the brussels sprouts 2 to 3 min until soft. Add garlic and red pepper flakes for 1 min. Keep warm on low.",
@@ -165,50 +165,50 @@
    ]
   },
   "buffalo-chicken-pasta": {
-   "name": "Buffalo Chicken Pasta",
-   "kinds": [
-    "prep"
-   ],
-   "serves": "",
-   "src": "Social post screenshot",
    "ings": [
     {
      "a": 2,
-     "u": "lb",
      "n": "chicken breasts",
-     "note": ""
+     "note": "",
+     "u": "lb"
     },
     {
      "a": 1,
-     "u": "",
      "n": "protein or whole wheat pasta",
-     "note": "14.5 oz box"
+     "note": "14.5 oz box",
+     "u": ""
     },
     {
      "a": 16,
-     "u": "oz",
      "n": "buffalo sauce",
-     "note": ""
+     "note": "",
+     "u": "oz"
     },
     {
      "a": 8,
-     "u": "oz",
      "n": "light or fat free ranch",
-     "note": ""
+     "note": "",
+     "u": "oz"
     },
     {
      "a": 1,
-     "u": "cup",
      "n": "reduced fat mexican cheese",
-     "note": "shredded"
+     "note": "shredded",
+     "u": "cup"
     },
     {
      "a": 1,
-     "u": "",
      "n": "ranch seasoning packet",
-     "note": ""
+     "note": "",
+     "u": ""
     }
    ],
+   "kinds": [
+    "prep"
+   ],
+   "name": "Buffalo Chicken Pasta",
+   "serves": "",
+   "src": "Social post screenshot",
    "steps": [
     "Put the chicken, ranch seasoning, buffalo sauce and ranch in the crockpot. Cook on high 3 to 4 hours.",
     "Cook the pasta during the last 30 minutes and drain.",
@@ -217,80 +217,80 @@
    ]
   },
   "chicken-francese": {
-   "name": "Chicken Francese",
-   "kinds": [
-    "dinner"
-   ],
-   "serves": "4",
-   "src": "Recipe binder",
    "ings": [
     {
      "a": 0.5625,
-     "u": "cup",
      "n": "flour",
-     "note": "1/2 cup plus 1 Tbsp, all-purpose, divided"
+     "note": "1/2 cup plus 1 Tbsp, all-purpose, divided",
+     "u": "cup"
     },
     {
      "a": 0,
-     "u": "",
      "n": "salt",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "black pepper",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 2,
-     "u": "",
      "n": "eggs",
-     "note": "large"
+     "note": "large",
+     "u": ""
     },
     {
      "a": 0.25,
-     "u": "cup",
      "n": "vegetable oil",
-     "note": "or canola, for frying"
+     "note": "or canola, for frying",
+     "u": "cup"
     },
     {
      "a": 1,
-     "u": "lb",
      "n": "chicken breasts",
-     "note": "boneless skinless, about 4"
+     "note": "boneless skinless, about 4",
+     "u": "lb"
     },
     {
      "a": 1,
-     "u": "",
      "n": "lemon",
-     "note": "half sliced thin, half juiced"
+     "note": "half sliced thin, half juiced",
+     "u": ""
     },
     {
      "a": 1,
-     "u": "cup",
      "n": "chicken broth",
-     "note": "low sodium"
+     "note": "low sodium",
+     "u": "cup"
     },
     {
      "a": 0.5,
-     "u": "cup",
      "n": "dry white wine",
-     "note": ""
+     "note": "",
+     "u": "cup"
     },
     {
      "a": 2,
-     "u": "Tbsp",
      "n": "butter",
-     "note": "unsalted, room temp"
+     "note": "unsalted, room temp",
+     "u": "Tbsp"
     },
     {
      "a": 2,
-     "u": "Tbsp",
      "n": "fresh parsley",
-     "note": "for garnish"
+     "note": "for garnish",
+     "u": "Tbsp"
     }
    ],
+   "kinds": [
+    "dinner"
+   ],
+   "name": "Chicken Francese",
+   "serves": "4",
+   "src": "Recipe binder",
    "steps": [
     "Whisk 1/2 cup flour with salt and pepper in a shallow dish. Whisk eggs with 2 Tbsp water in another.",
     "Heat oil over medium-high. Dredge chicken in flour, dip in egg, and brown lightly on both sides. Rest on paper towels.",
@@ -299,86 +299,86 @@
    ]
   },
   "chicken-martini": {
-   "name": "Chicken Martini",
-   "kinds": [
-    "dinner"
-   ],
-   "serves": "",
-   "src": "TheFoodXP printout, your changes",
    "ings": [
     {
      "a": 4,
-     "u": "",
      "n": "chicken breasts",
-     "note": "boneless skinless"
+     "note": "boneless skinless",
+     "u": ""
     },
     {
      "a": 1,
-     "u": "cup",
      "n": "breadcrumbs",
-     "note": "plain"
+     "note": "plain",
+     "u": "cup"
     },
     {
      "a": 0.5,
-     "u": "cup",
      "n": "parmesan",
-     "note": "grated"
+     "note": "grated",
+     "u": "cup"
     },
     {
      "a": 2,
-     "u": "",
      "n": "eggs",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 2,
-     "u": "Tbsp",
      "n": "olive oil",
-     "note": ""
+     "note": "",
+     "u": "Tbsp"
     },
     {
      "a": 0,
-     "u": "",
      "n": "fresh parsley",
-     "note": "to garnish"
+     "note": "to garnish",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "garlic powder",
-     "note": "mixed into the breading"
+     "note": "mixed into the breading",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "salt",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "black pepper",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 1,
-     "u": "cup",
      "n": "dry white wine",
-     "note": ""
+     "note": "",
+     "u": "cup"
     },
     {
      "a": 1,
-     "u": "",
      "n": "lemon",
-     "note": "squeezed"
+     "note": "squeezed",
+     "u": ""
     },
     {
      "a": 3,
-     "u": "Tbsp",
      "n": "butter",
-     "note": "unsalted"
+     "note": "unsalted",
+     "u": "Tbsp"
     }
    ],
+   "kinds": [
+    "dinner"
+   ],
+   "name": "Chicken Martini",
+   "serves": "",
+   "src": "TheFoodXP printout, your changes",
    "steps": [
     "Slice the chicken breasts thin horizontally and flatten. Season with salt and pepper.",
     "Mix breadcrumbs, parmesan and garlic powder. Dip chicken in beaten egg, then press into the crumbs.",
@@ -387,110 +387,110 @@
    ]
   },
   "dan-dan-noodles": {
-   "name": "Dan Dan Noodles",
-   "kinds": [
-    "dinner"
-   ],
-   "serves": "",
-   "src": "Half Baked Harvest (printout)",
    "ings": [
     {
      "a": 0.4583,
-     "u": "cup",
      "n": "sesame oil",
-     "note": "1/3 cup plus 2 Tbsp"
+     "note": "1/3 cup plus 2 Tbsp",
+     "u": "cup"
     },
     {
      "a": 6,
-     "u": "clove",
      "n": "garlic",
-     "note": "thinly sliced"
+     "note": "thinly sliced",
+     "u": "clove"
     },
     {
      "a": 2,
-     "u": "Tbsp",
      "n": "red pepper flakes",
-     "note": "1 to 2 Tbsp"
+     "note": "1 to 2 Tbsp",
+     "u": "Tbsp"
     },
     {
      "a": 0.5,
-     "u": "cup",
      "n": "soy sauce",
-     "note": "low sodium"
+     "note": "low sodium",
+     "u": "cup"
     },
     {
      "a": 0.25,
-     "u": "cup",
      "n": "hoisin sauce",
-     "note": ""
+     "note": "",
+     "u": "cup"
     },
     {
      "a": 1,
-     "u": "Tbsp",
      "n": "honey",
-     "note": ""
+     "note": "",
+     "u": "Tbsp"
     },
     {
      "a": 2,
-     "u": "Tbsp",
      "n": "rice vinegar",
-     "note": ""
+     "note": "",
+     "u": "Tbsp"
     },
     {
      "a": 3,
-     "u": "Tbsp",
      "n": "peanut butter",
-     "note": "creamy, or tahini"
+     "note": "creamy, or tahini",
+     "u": "Tbsp"
     },
     {
      "a": 8,
-     "u": "oz",
      "n": "chinese egg noodles",
-     "note": "or rice noodles"
+     "note": "or rice noodles",
+     "u": "oz"
     },
     {
      "a": 2.5,
-     "u": "cup",
      "n": "chicken broth",
-     "note": "low sodium"
+     "note": "low sodium",
+     "u": "cup"
     },
     {
      "a": 2,
-     "u": "cup",
      "n": "baby spinach",
-     "note": "roughly chopped"
+     "note": "roughly chopped",
+     "u": "cup"
     },
     {
      "a": 0.5,
-     "u": "lb",
      "n": "ground chicken",
-     "note": "or pork"
+     "note": "or pork",
+     "u": "lb"
     },
     {
      "a": 2,
-     "u": "cup",
      "n": "mushrooms",
-     "note": "mixed, chopped"
+     "note": "mixed, chopped",
+     "u": "cup"
     },
     {
      "a": 0,
-     "u": "",
      "n": "black pepper",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 1,
-     "u": "",
      "n": "shallot",
-     "note": "chopped"
+     "note": "chopped",
+     "u": ""
     },
     {
      "a": 4,
-     "u": "",
      "n": "green onions",
-     "note": "chopped"
+     "note": "chopped",
+     "u": ""
     }
    ],
+   "kinds": [
+    "dinner"
+   ],
+   "name": "Dan Dan Noodles",
+   "serves": "",
+   "src": "Half Baked Harvest (printout)",
    "steps": [
     "Chili oil: warm 1/3 cup sesame oil, the garlic and chili flakes over medium about 5 min. Pour into a heatproof jar.",
     "Whisk soy sauce, hoisin, honey, vinegar, peanut butter and 1/3 cup water.",
@@ -500,109 +500,211 @@
    ]
   },
   "ground-beef-bowls": {
-   "name": "Ground Beef Bowls",
-   "kinds": [
-    "dinner"
-   ],
-   "serves": "",
-   "src": "Your recipe",
    "ings": [
     {
      "a": 2,
-     "u": "",
      "n": "sweet potatoes",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 1,
-     "u": "lb",
      "n": "ground beef",
-     "note": "90/10"
+     "note": "90/10",
+     "u": "lb"
     },
     {
      "a": 1,
-     "u": "",
      "n": "avocado",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 2,
-     "u": "",
      "n": "cottage cheese",
-     "note": "containers"
+     "note": "containers",
+     "u": ""
     }
    ],
-   "steps": []
-  },
-  "penne-vodka": {
-   "name": "Penne with Spicy Vodka-Tomato Cream Sauce",
    "kinds": [
     "dinner"
    ],
-   "serves": "6",
-   "src": "Magazine clipping",
+   "name": "Ground Beef Bowls",
+   "serves": "",
+   "src": "Your recipe",
+   "steps": []
+  },
+  "honey-garlic-chicken-rice": {
    "ings": [
     {
+     "a": 1.75,
+     "n": "chicken breasts",
+     "note": "794g (28 oz), cubed",
+     "u": "lb"
+    },
+    {
+     "a": 2,
+     "n": "chili crisp",
+     "note": "1 for marinade, 1 for sauce",
+     "u": "Tbsp"
+    },
+    {
      "a": 1,
-     "u": "Tbsp",
-     "n": "olive oil",
-     "note": ""
+     "n": "garlic powder",
+     "note": "",
+     "u": "Tbsp"
     },
     {
      "a": 0.5,
-     "u": "lb",
-     "n": "spicy italian sausage",
-     "note": ""
+     "n": "black pepper",
+     "note": "",
+     "u": "Tbsp"
+    },
+    {
+     "a": 1,
+     "n": "gochugaru",
+     "note": "half for marinade, half for sauce, or use red pepper flakes",
+     "u": "Tbsp"
     },
     {
      "a": 4,
-     "u": "clove",
+     "n": "soy sauce",
+     "note": "2 for marinade, 2 for sauce",
+     "u": "Tbsp"
+    },
+    {
+     "a": 1,
+     "n": "avocado oil",
+     "note": "",
+     "u": "Tbsp"
+    },
+    {
+     "a": 1,
      "n": "garlic",
-     "note": "minced"
+     "note": "minced",
+     "u": "tsp"
     },
     {
      "a": 1,
-     "u": "can",
+     "n": "sesame oil",
+     "note": "",
+     "u": "Tbsp"
+    },
+    {
+     "a": 4,
+     "n": "honey",
+     "note": "",
+     "u": "Tbsp"
+    },
+    {
+     "a": 1,
+     "n": "mirin",
+     "note": "",
+     "u": "Tbsp"
+    },
+    {
+     "a": 1.5,
+     "n": "long grain white rice",
+     "note": "280g dry, 650g cooked",
+     "u": "cup"
+    },
+    {
+     "a": 4,
+     "n": "green onions",
+     "note": "1/2 cup chopped",
+     "u": ""
+    },
+    {
+     "a": 0.5,
+     "n": "onion",
+     "note": "1/2 cup chopped",
+     "u": ""
+    }
+   ],
+   "kinds": [
+    "prep"
+   ],
+   "name": "Honey Garlic Chicken and Rice",
+   "serves": "5",
+   "src": "Instagram (stealth_health_life), instagram.com/reel/Com89_njdmz. Per serving: 495 cal, 37g protein, 59g carbs, 13g fat",
+   "steps": [
+    "Cook the rice.",
+    "Toss the cubed chicken with the marinade: 1 Tbsp chili crisp, garlic powder, pepper, 1/2 Tbsp gochugaru, 2 Tbsp soy sauce and the avocado oil.",
+    "Mix the sauce: 2 Tbsp soy sauce, minced garlic, 1 Tbsp chili crisp, sesame oil, honey, mirin and 1/2 Tbsp gochugaru.",
+    "Brown the chicken in a large pan until it reaches 165°F, then take it out.",
+    "Cook the onion in the same pan until soft.",
+    "Add the rice, chicken, sauce and green onions. Stir until coated and hot, then divide into 5 portions."
+   ]
+  },
+  "penne-vodka": {
+   "ings": [
+    {
+     "a": 1,
+     "n": "olive oil",
+     "note": "",
+     "u": "Tbsp"
+    },
+    {
+     "a": 0.5,
+     "n": "spicy italian sausage",
+     "note": "",
+     "u": "lb"
+    },
+    {
+     "a": 4,
+     "n": "garlic",
+     "note": "minced",
+     "u": "clove"
+    },
+    {
+     "a": 1,
      "n": "crushed tomatoes",
-     "note": "28 oz, low sodium"
+     "note": "28 oz, low sodium",
+     "u": "can"
     },
     {
      "a": 0.5,
-     "u": "tsp",
      "n": "salt",
-     "note": ""
+     "note": "",
+     "u": "tsp"
     },
     {
      "a": 1,
-     "u": "lb",
      "n": "penne",
-     "note": ""
+     "note": "",
+     "u": "lb"
     },
     {
      "a": 0.5,
-     "u": "cup",
      "n": "heavy cream",
-     "note": "whipping cream"
+     "note": "whipping cream",
+     "u": "cup"
     },
     {
      "a": 2,
-     "u": "Tbsp",
      "n": "vodka",
-     "note": ""
+     "note": "",
+     "u": "Tbsp"
     },
     {
      "a": 0.25,
-     "u": "cup",
      "n": "fresh parsley",
-     "note": "chopped"
+     "note": "chopped",
+     "u": "cup"
     },
     {
      "a": 0,
-     "u": "",
      "n": "parmesan",
-     "note": "for garnish"
+     "note": "for garnish",
+     "u": ""
     }
    ],
+   "kinds": [
+    "dinner"
+   ],
+   "name": "Penne with Spicy Vodka-Tomato Cream Sauce",
+   "serves": "6",
+   "src": "Magazine clipping",
    "steps": [
     "Brown the sausage in oil over medium heat, about 5 min. Add garlic for 1 min.",
     "Add tomatoes and salt, bring to a boil, then simmer uncovered 15 min.",
@@ -610,87 +712,314 @@
     "Stir cream and vodka into the sauce and bring to a boil. Lower the heat, add pasta, stir in parsley and top with parmesan."
    ]
   },
-  "spaghetti-meatballs": {
-   "name": "Spaghetti and Meatballs",
+  "philly-cheesesteak-mac": {
+   "ings": [
+    {
+     "a": 1.75,
+     "n": "ground beef",
+     "note": "800g, extra lean (top round)",
+     "u": "lb"
+    },
+    {
+     "a": 1.5,
+     "n": "butter",
+     "note": "20g, or light butter",
+     "u": "Tbsp"
+    },
+    {
+     "a": 1,
+     "n": "garlic",
+     "note": "minced",
+     "u": "Tbsp"
+    },
+    {
+     "a": 1,
+     "n": "onion",
+     "note": "small, white, chopped, 100g",
+     "u": ""
+    },
+    {
+     "a": 1.5,
+     "n": "bell peppers",
+     "note": "mixed colors, chopped, 225g total",
+     "u": ""
+    },
+    {
+     "a": 1.5,
+     "n": "salt",
+     "note": "",
+     "u": "tsp"
+    },
+    {
+     "a": 1.5,
+     "n": "black pepper",
+     "note": "",
+     "u": "tsp"
+    },
+    {
+     "a": 1.5,
+     "n": "paprika",
+     "note": "",
+     "u": "tsp"
+    },
+    {
+     "a": 1,
+     "n": "red pepper flakes",
+     "note": "",
+     "u": "tsp"
+    },
+    {
+     "a": 5,
+     "n": "light cream cheese",
+     "note": "140g",
+     "u": "oz"
+    },
+    {
+     "a": 0.5,
+     "n": "mozzarella",
+     "note": "shredded, 50g",
+     "u": "cup"
+    },
+    {
+     "a": 4,
+     "n": "light cheese slices",
+     "note": "3 to 4, 19g each",
+     "u": ""
+    },
+    {
+     "a": 8.5,
+     "n": "elbow macaroni",
+     "note": "240g dry",
+     "u": "oz"
+    },
+    {
+     "a": 0,
+     "n": "fresh parsley",
+     "note": "to garnish",
+     "u": ""
+    }
+   ],
+   "kinds": [
+    "prep"
+   ],
+   "name": "Creamy Philly Cheesesteak Mac n Cheese",
+   "serves": "4",
+   "src": "Instagram (jalalsamfit), instagram.com/reel/DEk_rguoE3B. Per serving: 546 cal, 62g protein, 48g carbs, 11g fat",
+   "steps": [
+    "Boil the macaroni. Save 1/2 cup (125ml) of the pasta water, then drain.",
+    "Cook the onion and bell peppers in the butter over medium heat for 5 to 6 min until soft.",
+    "Take the vegetables out or push them to the sides. Add the beef, garlic, salt, pepper, paprika and red pepper flakes and cook on high about 8 min, until browned and cooked through.",
+    "Lower the heat. Stir in the cream cheese, mozzarella, cheese slices and saved pasta water until creamy.",
+    "Stir in the macaroni, top with parsley and divide into 4 portions."
+   ]
+  },
+  "roasted-red-pepper-bolognese": {
+   "ings": [
+    {
+     "a": 2,
+     "n": "olive oil",
+     "note": "extra-virgin",
+     "u": "Tbsp"
+    },
+    {
+     "a": 3,
+     "n": "shallot",
+     "note": "medium, chopped",
+     "u": ""
+    },
+    {
+     "a": 2,
+     "n": "red bell peppers",
+     "note": "seeded and thinly sliced",
+     "u": ""
+    },
+    {
+     "a": 6,
+     "n": "garlic",
+     "note": "finely chopped or grated",
+     "u": "clove"
+    },
+    {
+     "a": 1,
+     "n": "lean ground beef",
+     "note": "or lamb or chicken",
+     "u": "lb"
+    },
+    {
+     "a": 0.75,
+     "n": "ground turkey",
+     "note": "in place of the spicy chicken sausage",
+     "u": "lb"
+    },
+    {
+     "a": 2,
+     "n": "dried oregano",
+     "note": "",
+     "u": "Tbsp"
+    },
+    {
+     "a": 2,
+     "n": "dried basil",
+     "note": "",
+     "u": "Tbsp"
+    },
+    {
+     "a": 0,
+     "n": "salt",
+     "note": "pink Himalayan",
+     "u": ""
+    },
+    {
+     "a": 0,
+     "n": "black pepper",
+     "note": "freshly ground",
+     "u": ""
+    },
+    {
+     "a": 0,
+     "n": "red pepper flakes",
+     "note": "",
+     "u": ""
+    },
+    {
+     "a": 1,
+     "n": "roasted red peppers",
+     "note": "16 oz, drained",
+     "u": "jar"
+    },
+    {
+     "a": 1,
+     "n": "tomato paste",
+     "note": "6 oz can or 4.5 oz tube",
+     "u": "can"
+    },
+    {
+     "a": 2,
+     "n": "fresh thyme",
+     "note": "sprigs",
+     "u": ""
+    },
+    {
+     "a": 0.33,
+     "n": "parmesan",
+     "note": "grated",
+     "u": "cup"
+    },
+    {
+     "a": 1,
+     "n": "rigatoni",
+     "note": "or pasta of your choice",
+     "u": "lb"
+    },
+    {
+     "a": 8,
+     "n": "burrata",
+     "note": "room temperature",
+     "u": "oz"
+    },
+    {
+     "a": 0,
+     "n": "fresh basil",
+     "note": "for serving",
+     "u": ""
+    }
+   ],
    "kinds": [
     "dinner"
    ],
-   "serves": "",
-   "src": "Recipe binder",
+   "name": "Roasted Red Pepper Bolognese",
+   "serves": "8",
+   "src": "Cookbook page (stovetop method)",
+   "steps": [
+    "Heat the oil in a large Dutch oven over medium-high. Cook the shallots and bell peppers, stirring, until soft, about 5 min.",
+    "Add garlic, beef, ground turkey, oregano and dried basil. Season with salt, pepper and chili flakes. Brown, breaking up the meat, about 10 min.",
+    "Meanwhile, blend the roasted red peppers and tomato paste until smooth, about 30 seconds.",
+    "Add the puree, 2 cups water and the thyme. Season, stir, cover, and cook on medium-low about 3 hours, stirring now and then.",
+    "Remove the thyme and stir in the parmesan. If the sauce is thin, simmer uncovered 20 to 30 min more.",
+    "Cook the rigatoni in salted water and drain. Toss with the sauce, then top bowls with burrata and fresh basil."
+   ]
+  },
+  "spaghetti-meatballs": {
    "ings": [
     {
      "a": 1,
-     "u": "lb",
      "n": "ground turkey",
-     "note": ""
+     "note": "",
+     "u": "lb"
     },
     {
      "a": 1,
-     "u": "Tbsp",
      "n": "dried basil",
-     "note": ""
+     "note": "",
+     "u": "Tbsp"
     },
     {
      "a": 1,
-     "u": "Tbsp",
      "n": "dried oregano",
-     "note": ""
+     "note": "",
+     "u": "Tbsp"
     },
     {
      "a": 1,
-     "u": "Tbsp",
      "n": "dried parsley",
-     "note": ""
+     "note": "",
+     "u": "Tbsp"
     },
     {
      "a": 1,
-     "u": "",
      "n": "eggs",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "breadcrumbs",
-     "note": "enough to cover the meat"
+     "note": "enough to cover the meat",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "garlic powder",
-     "note": "half as much as the herbs"
+     "note": "half as much as the herbs",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "salt",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "black pepper",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "olive oil",
-     "note": "for the pan"
+     "note": "for the pan",
+     "u": ""
     },
     {
      "a": 1,
-     "u": "jar",
      "n": "pasta sauce",
-     "note": ""
+     "note": "",
+     "u": "jar"
     },
     {
      "a": 0,
-     "u": "",
      "n": "spaghetti",
-     "note": ""
+     "note": "",
+     "u": ""
     }
    ],
+   "kinds": [
+    "dinner"
+   ],
+   "name": "Spaghetti and Meatballs",
+   "serves": "",
+   "src": "Recipe binder",
    "steps": [
     "Mix turkey, breadcrumbs, egg, herbs, garlic powder, salt and pepper by hand. Roll into balls.",
     "Brown the meatballs in oil on all sides.",
@@ -698,109 +1027,217 @@
     "Start the pasta water once the meatballs are simmering."
    ]
   },
+  "spicy-tomato-chicken-pasta": {
+   "ings": [
+    {
+     "a": 0.75,
+     "n": "chicken breasts",
+     "note": "340g (12 oz), diced",
+     "u": "lb"
+    },
+    {
+     "a": 0.5,
+     "n": "sun-dried tomatoes",
+     "note": "chopped, 60g",
+     "u": "cup"
+    },
+    {
+     "a": 2,
+     "n": "tomato paste",
+     "note": "10g",
+     "u": "tsp"
+    },
+    {
+     "a": 2,
+     "n": "soy sauce",
+     "note": "low sodium, 10g",
+     "u": "tsp"
+    },
+    {
+     "a": 0,
+     "n": "salt",
+     "note": "",
+     "u": ""
+    },
+    {
+     "a": 0,
+     "n": "black pepper",
+     "note": "",
+     "u": ""
+    },
+    {
+     "a": 0,
+     "n": "garlic",
+     "note": "to taste, for the marinade",
+     "u": ""
+    },
+    {
+     "a": 0,
+     "n": "red pepper flakes",
+     "note": "to taste",
+     "u": ""
+    },
+    {
+     "a": 6,
+     "n": "penne",
+     "note": "168g dry, or any short pasta",
+     "u": "oz"
+    },
+    {
+     "a": 0.4,
+     "n": "pasta sauce",
+     "note": "100g, arrabbiata or any marinara",
+     "u": "cup"
+    },
+    {
+     "a": 2.5,
+     "n": "milk",
+     "note": "1%, 40g",
+     "u": "Tbsp"
+    },
+    {
+     "a": 1.75,
+     "n": "light cream cheese",
+     "note": "1/3 less fat, 50g",
+     "u": "oz"
+    },
+    {
+     "a": 2,
+     "n": "honey",
+     "note": "15g",
+     "u": "tsp"
+    },
+    {
+     "a": 0,
+     "n": "chives",
+     "note": "to garnish",
+     "u": ""
+    },
+    {
+     "a": 0,
+     "n": "dried parsley",
+     "note": "to garnish",
+     "u": ""
+    }
+   ],
+   "kinds": [
+    "dinner"
+   ],
+   "name": "Spicy Tomato Chicken Pasta",
+   "serves": "3",
+   "src": "Instagram (eatcounter and stealth_health_life), instagram.com/reel/CnUvaxAqrTF. Per serving: 435 cal, 38g protein, 49g carbs, 10g fat",
+   "steps": [
+    "Mix the chicken with the sun-dried tomatoes, tomato paste, soy sauce, salt, pepper, garlic and red pepper flakes.",
+    "Cook the pasta in just enough water to cover (about 20 oz) with several pinches of salt. Save 1/3 cup of the pasta water.",
+    "Brown the chicken over medium-high heat. Once it's cooked through (165°F), reduce to low.",
+    "Stir in the pasta sauce, milk, cream cheese and honey until smooth.",
+    "Add the pasta and saved pasta water and bring to a light bubble until the sauce thickens.",
+    "Top with chives, dried parsley and red pepper flakes. Divide into 3 portions."
+   ]
+  },
   "spinach-feta-chicken-burgers": {
-   "name": "Mini Spinach and Feta Chicken Burgers with Cauliflower Mash",
+   "ings": [
+    {
+     "a": 1,
+     "n": "ground chicken",
+     "note": "85 to 92% lean",
+     "u": "lb"
+    },
+    {
+     "a": 6,
+     "n": "garlic",
+     "note": "3 for burgers, 3 for mash",
+     "u": "clove"
+    },
+    {
+     "a": 4,
+     "n": "feta",
+     "note": "crumbled",
+     "u": "oz"
+    },
+    {
+     "a": 2,
+     "n": "baby spinach",
+     "note": "chopped",
+     "u": "cup"
+    },
+    {
+     "a": 2,
+     "n": "fresh parsley",
+     "note": "chopped",
+     "u": "Tbsp"
+    },
+    {
+     "a": 0.5,
+     "n": "mozzarella",
+     "note": "shredded",
+     "opt": true,
+     "u": "cup"
+    },
+    {
+     "a": 0,
+     "n": "salt",
+     "note": "",
+     "u": ""
+    },
+    {
+     "a": 0,
+     "n": "black pepper",
+     "note": "",
+     "u": ""
+    },
+    {
+     "a": 1,
+     "n": "avocado oil",
+     "note": "",
+     "u": "tsp"
+    },
+    {
+     "a": 1,
+     "n": "cauliflower",
+     "note": "chopped",
+     "u": "head"
+    },
+    {
+     "a": 4,
+     "n": "milk",
+     "note": "unsweetened, 3 to 4 Tbsp",
+     "u": "Tbsp"
+    },
+    {
+     "a": 0.25,
+     "n": "parmesan",
+     "note": "",
+     "u": "cup"
+    },
+    {
+     "a": 2,
+     "n": "ghee",
+     "note": "1 to 2 Tbsp",
+     "u": "Tbsp"
+    },
+    {
+     "a": 2,
+     "n": "zucchini",
+     "note": "sauteed, on the side",
+     "opt": true,
+     "u": ""
+    },
+    {
+     "a": 1,
+     "n": "bread",
+     "note": "on the side",
+     "opt": true,
+     "u": "loaf"
+    }
+   ],
    "kinds": [
     "dinner",
     "prep"
    ],
+   "name": "Mini Spinach and Feta Chicken Burgers with Cauliflower Mash",
    "serves": "",
    "src": "Instagram (sara.haven) printout",
-   "ings": [
-    {
-     "a": 1,
-     "u": "lb",
-     "n": "ground chicken",
-     "note": "85 to 92% lean"
-    },
-    {
-     "a": 6,
-     "u": "clove",
-     "n": "garlic",
-     "note": "3 for burgers, 3 for mash"
-    },
-    {
-     "a": 4,
-     "u": "oz",
-     "n": "feta",
-     "note": "crumbled"
-    },
-    {
-     "a": 2,
-     "u": "cup",
-     "n": "baby spinach",
-     "note": "chopped"
-    },
-    {
-     "a": 2,
-     "u": "Tbsp",
-     "n": "fresh parsley",
-     "note": "chopped"
-    },
-    {
-     "a": 0.5,
-     "u": "cup",
-     "n": "mozzarella",
-     "note": "shredded",
-     "opt": true
-    },
-    {
-     "a": 0,
-     "u": "",
-     "n": "salt",
-     "note": ""
-    },
-    {
-     "a": 0,
-     "u": "",
-     "n": "black pepper",
-     "note": ""
-    },
-    {
-     "a": 1,
-     "u": "tsp",
-     "n": "avocado oil",
-     "note": ""
-    },
-    {
-     "a": 1,
-     "u": "head",
-     "n": "cauliflower",
-     "note": "chopped"
-    },
-    {
-     "a": 4,
-     "u": "Tbsp",
-     "n": "milk",
-     "note": "unsweetened, 3 to 4 Tbsp"
-    },
-    {
-     "a": 0.25,
-     "u": "cup",
-     "n": "parmesan",
-     "note": ""
-    },
-    {
-     "a": 2,
-     "u": "Tbsp",
-     "n": "ghee",
-     "note": "1 to 2 Tbsp"
-    },
-    {
-     "a": 2,
-     "u": "",
-     "n": "zucchini",
-     "note": "sauteed, on the side",
-     "opt": true
-    },
-    {
-     "a": 1,
-     "u": "loaf",
-     "n": "bread",
-     "note": "on the side",
-     "opt": true
-    }
-   ],
    "steps": [
     "Mix chicken, garlic, feta, spinach, parsley, mozzarella, salt and pepper by hand. Shape 12 mini burgers.",
     "Heat avocado oil over medium-high and cook the burgers on each side until no longer pink inside.",
@@ -809,110 +1246,110 @@
    ]
   },
   "sun-dried-tomato-chicken-pasta": {
-   "name": "Creamy Sun-Dried Tomato Chicken Pasta",
-   "kinds": [
-    "dinner"
-   ],
-   "serves": "4",
-   "src": "Half Baked Harvest (printout), your 4-serving amounts",
    "ings": [
     {
      "a": 0.5,
-     "u": "jar",
      "n": "sun-dried tomatoes",
-     "note": "oil-packed, 8 oz jar"
+     "note": "oil-packed, 8 oz jar",
+     "u": "jar"
     },
     {
      "a": 0.75,
-     "u": "lb",
      "n": "chicken breasts",
-     "note": "boneless skinless, cubed"
+     "note": "boneless skinless, cubed",
+     "u": "lb"
     },
     {
      "a": 2.75,
-     "u": "tsp",
      "n": "italian seasoning",
-     "note": ""
+     "note": "",
+     "u": "tsp"
     },
     {
      "a": 0.75,
-     "u": "tsp",
      "n": "paprika",
-     "note": ""
+     "note": "",
+     "u": "tsp"
     },
     {
      "a": 0,
-     "u": "",
      "n": "red pepper flakes",
-     "note": "pinch"
+     "note": "pinch",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "salt",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "black pepper",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 0.5,
-     "u": "cup",
      "n": "parmesan",
-     "note": "grated"
+     "note": "grated",
+     "u": "cup"
     },
     {
      "a": 1.33,
-     "u": "Tbsp",
      "n": "butter",
-     "note": ""
+     "note": "",
+     "u": "Tbsp"
     },
     {
      "a": 0.75,
-     "u": "",
      "n": "shallot",
-     "note": "chopped"
+     "note": "chopped",
+     "u": ""
     },
     {
      "a": 2,
-     "u": "clove",
      "n": "garlic",
-     "note": "chopped"
+     "note": "chopped",
+     "u": "clove"
     },
     {
      "a": 0.67,
-     "u": "lb",
      "n": "short pasta",
-     "note": "scaled from 1 lb for 6 servings"
+     "note": "scaled from 1 lb for 6 servings",
+     "u": "lb"
     },
     {
      "a": 0.67,
-     "u": "cup",
      "n": "heavy cream",
-     "note": ""
+     "note": "",
+     "u": "cup"
     },
     {
      "a": 1.5,
-     "u": "tsp",
      "n": "dijon mustard",
-     "note": ""
+     "note": "",
+     "u": "tsp"
     },
     {
      "a": 1.33,
-     "u": "cup",
      "n": "baby spinach",
-     "note": ""
+     "note": "",
+     "u": "cup"
     },
     {
      "a": 1,
-     "u": "",
      "n": "lemon",
-     "note": "juiced"
+     "note": "juiced",
+     "u": ""
     }
    ],
+   "kinds": [
+    "dinner"
+   ],
+   "name": "Creamy Sun-Dried Tomato Chicken Pasta",
+   "serves": "4",
+   "src": "Half Baked Harvest (printout), your 4-serving amounts",
    "steps": [
     "Drain about 3 Tbsp oil from the sun-dried tomato jar into a large pot. Chop the tomatoes.",
     "Over medium-high, cook chicken with most of the Italian seasoning, paprika, chili flakes, salt and pepper until golden, about 5 min. Add a little parmesan for 1 min, then remove.",
@@ -921,175 +1358,175 @@
    ]
   },
   "taco-meal-prep": {
-   "name": "Taco Meal Prep",
-   "kinds": [
-    "prep"
-   ],
-   "serves": "",
-   "src": "Kevin's meal prep",
    "ings": [
     {
      "a": 1.3,
-     "u": "lb",
      "n": "ground turkey",
-     "note": "1 to 1.3 lb"
+     "note": "1 to 1.3 lb",
+     "u": "lb"
     },
     {
      "a": 0,
-     "u": "",
      "n": "taco seasoning",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "minute rice",
-     "note": ""
+     "note": "",
+     "u": ""
     }
    ],
+   "kinds": [
+    "prep"
+   ],
+   "name": "Taco Meal Prep",
+   "serves": "",
+   "src": "Kevin's meal prep",
    "steps": []
   },
   "tacos": {
-   "name": "Tacos",
-   "kinds": [
-    "dinner"
-   ],
-   "serves": "",
-   "src": "Your recipe",
    "ings": [
     {
      "a": 1,
-     "u": "lb",
      "n": "ground beef or turkey",
-     "note": "your pick"
+     "note": "your pick",
+     "u": "lb"
     },
     {
      "a": 0,
-     "u": "",
      "n": "tortillas",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "taco shells",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "taco cheese",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "sour cream",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "avocado",
-     "note": ""
+     "note": "",
+     "u": ""
     },
     {
      "a": 0,
-     "u": "",
      "n": "taco seasoning",
-     "note": ""
+     "note": "",
+     "u": ""
     }
    ],
+   "kinds": [
+    "dinner"
+   ],
+   "name": "Tacos",
+   "serves": "",
+   "src": "Your recipe",
    "steps": []
   },
   "turkey-mediterranean-skillet": {
-   "name": "Turkey Mediterranean Skillet",
+   "ings": [
+    {
+     "a": 1,
+     "n": "olive oil",
+     "note": "",
+     "u": "Tbsp"
+    },
+    {
+     "a": 1,
+     "n": "ground turkey",
+     "note": "",
+     "u": "lb"
+    },
+    {
+     "a": 1,
+     "n": "onion",
+     "note": "small, chopped",
+     "u": ""
+    },
+    {
+     "a": 2,
+     "n": "garlic",
+     "note": "minced",
+     "u": "tsp"
+    },
+    {
+     "a": 1,
+     "n": "salt",
+     "note": "",
+     "u": "tsp"
+    },
+    {
+     "a": 0.5,
+     "n": "black pepper",
+     "note": "",
+     "u": "tsp"
+    },
+    {
+     "a": 0.5,
+     "n": "dried oregano",
+     "note": "",
+     "u": "tsp"
+    },
+    {
+     "a": 0.5,
+     "n": "sun-dried tomatoes",
+     "note": "drained, chopped",
+     "u": "cup"
+    },
+    {
+     "a": 1,
+     "n": "long grain white rice",
+     "note": "",
+     "u": "cup"
+    },
+    {
+     "a": 2,
+     "n": "chicken broth",
+     "note": "",
+     "u": "cup"
+    },
+    {
+     "a": 5,
+     "n": "baby spinach",
+     "note": "",
+     "u": "oz"
+    },
+    {
+     "a": 1,
+     "n": "lemon",
+     "note": "zested and juiced",
+     "u": ""
+    },
+    {
+     "a": 0.5,
+     "n": "feta",
+     "note": "crumbled",
+     "u": "cup"
+    }
+   ],
    "kinds": [
     "dinner",
     "prep"
    ],
+   "name": "Turkey Mediterranean Skillet",
    "serves": "",
    "src": "Instagram (homemadefoodjunkie) printout",
-   "ings": [
-    {
-     "a": 1,
-     "u": "Tbsp",
-     "n": "olive oil",
-     "note": ""
-    },
-    {
-     "a": 1,
-     "u": "lb",
-     "n": "ground turkey",
-     "note": ""
-    },
-    {
-     "a": 1,
-     "u": "",
-     "n": "onion",
-     "note": "small, chopped"
-    },
-    {
-     "a": 2,
-     "u": "tsp",
-     "n": "garlic",
-     "note": "minced"
-    },
-    {
-     "a": 1,
-     "u": "tsp",
-     "n": "salt",
-     "note": ""
-    },
-    {
-     "a": 0.5,
-     "u": "tsp",
-     "n": "black pepper",
-     "note": ""
-    },
-    {
-     "a": 0.5,
-     "u": "tsp",
-     "n": "dried oregano",
-     "note": ""
-    },
-    {
-     "a": 0.5,
-     "u": "cup",
-     "n": "sun-dried tomatoes",
-     "note": "drained, chopped"
-    },
-    {
-     "a": 1,
-     "u": "cup",
-     "n": "long grain white rice",
-     "note": ""
-    },
-    {
-     "a": 2,
-     "u": "cup",
-     "n": "chicken broth",
-     "note": ""
-    },
-    {
-     "a": 5,
-     "u": "oz",
-     "n": "baby spinach",
-     "note": ""
-    },
-    {
-     "a": 1,
-     "u": "",
-     "n": "lemon",
-     "note": "zested and juiced"
-    },
-    {
-     "a": 0.5,
-     "u": "cup",
-     "n": "feta",
-     "note": "crumbled"
-    }
-   ],
    "steps": [
     "Heat oil over medium-high. Cook turkey, onion, garlic, salt, pepper and oregano until browned.",
     "Stir in sun-dried tomatoes, rice and broth. Boil, cover, and cook on low 15 min until the rice is tender.",
@@ -1098,115 +1535,115 @@
    ]
   },
   "turkey-sandwiches": {
-   "name": "Turkey Sandwiches",
-   "kinds": [
-    "prep"
-   ],
-   "serves": "",
-   "src": "Kevin's meal prep",
    "ings": [
     {
      "a": 1,
-     "u": "loaf",
      "n": "sourdough bread",
-     "note": ""
+     "note": "",
+     "u": "loaf"
     },
     {
      "a": 1,
-     "u": "lb",
      "n": "sliced deli turkey",
-     "note": ""
+     "note": "",
+     "u": "lb"
     },
     {
      "a": 0,
-     "u": "",
      "n": "reduced fat cheese",
-     "note": "sliced"
+     "note": "sliced",
+     "u": ""
     }
    ],
+   "kinds": [
+    "prep"
+   ],
+   "name": "Turkey Sandwiches",
+   "serves": "",
+   "src": "Kevin's meal prep",
    "steps": []
   },
   "weeknight-salmon": {
-   "name": "Weeknight Salmon with Baby New Potatoes and Dill",
-   "kinds": [
-    "dinner"
-   ],
-   "serves": "4",
-   "src": "Recipe binder",
    "ings": [
     {
      "a": 1,
-     "u": "lb",
      "n": "baby new potatoes",
-     "note": "quartered"
+     "note": "quartered",
+     "u": "lb"
     },
     {
      "a": 2,
-     "u": "Tbsp",
      "n": "olive oil",
-     "note": ""
+     "note": "",
+     "u": "Tbsp"
     },
     {
      "a": 1,
-     "u": "tsp",
      "n": "garlic salt",
-     "note": "divided"
+     "note": "divided",
+     "u": "tsp"
     },
     {
      "a": 1,
-     "u": "tsp",
      "n": "kosher salt",
-     "note": "divided"
+     "note": "divided",
+     "u": "tsp"
     },
     {
      "a": 1,
-     "u": "tsp",
      "n": "black pepper",
-     "note": "freshly ground"
+     "note": "freshly ground",
+     "u": "tsp"
     },
     {
      "a": 1,
-     "u": "tsp",
      "n": "paprika",
-     "note": ""
+     "note": "",
+     "u": "tsp"
     },
     {
      "a": 1,
-     "u": "tsp",
      "n": "onion powder",
-     "note": ""
+     "note": "",
+     "u": "tsp"
     },
     {
      "a": 4,
-     "u": "",
      "n": "salmon fillets",
-     "note": "skin-on, about 1 1/2 inches thick"
+     "note": "skin-on, about 1 1/2 inches thick",
+     "u": ""
     },
     {
      "a": 3,
-     "u": "Tbsp",
      "n": "butter",
-     "note": "unsalted, melted"
+     "note": "unsalted, melted",
+     "u": "Tbsp"
     },
     {
      "a": 2,
-     "u": "",
      "n": "lemon",
-     "note": "Meyer lemons"
+     "note": "Meyer lemons",
+     "u": ""
     },
     {
      "a": 1,
-     "u": "Tbsp",
      "n": "fresh dill",
-     "note": "chopped"
+     "note": "chopped",
+     "u": "Tbsp"
     },
     {
      "a": 1,
-     "u": "Tbsp",
      "n": "fresh parsley",
-     "note": "chopped"
+     "note": "chopped",
+     "u": "Tbsp"
     }
    ],
+   "kinds": [
+    "dinner"
+   ],
+   "name": "Weeknight Salmon with Baby New Potatoes and Dill",
+   "serves": "4",
+   "src": "Recipe binder",
    "steps": [
     "Heat the oven to 425°F.",
     "Toss the potatoes with the olive oil and 1/2 tsp each of garlic salt and kosher salt. Spread them on one end of a nonstick or foil-lined sheet pan.",
@@ -1216,132 +1653,6 @@
     "Drizzle the melted butter over the salmon and potatoes, sprinkle on the spice mix, and squeeze one lemon over the whole pan.",
     "Bake until the salmon flakes with a fork, 10 to 12 min.",
     "Cut the other lemon into wedges. Top with dill and parsley and serve with the wedges. Leftovers keep 1 to 3 days in the fridge."
-   ]
-  },
-  "roasted-red-pepper-bolognese": {
-   "name": "Roasted Red Pepper Bolognese",
-   "kinds": [
-    "dinner"
-   ],
-   "serves": "8",
-   "src": "Cookbook page (stovetop method)",
-   "ings": [
-    {
-     "a": 2,
-     "u": "Tbsp",
-     "n": "olive oil",
-     "note": "extra-virgin"
-    },
-    {
-     "a": 3,
-     "u": "",
-     "n": "shallot",
-     "note": "medium, chopped"
-    },
-    {
-     "a": 2,
-     "u": "",
-     "n": "red bell peppers",
-     "note": "seeded and thinly sliced"
-    },
-    {
-     "a": 6,
-     "u": "clove",
-     "n": "garlic",
-     "note": "finely chopped or grated"
-    },
-    {
-     "a": 1,
-     "u": "lb",
-     "n": "lean ground beef",
-     "note": "or lamb or chicken"
-    },
-    {
-     "a": 0.75,
-     "u": "lb",
-     "n": "ground turkey",
-     "note": "in place of the spicy chicken sausage"
-    },
-    {
-     "a": 2,
-     "u": "Tbsp",
-     "n": "dried oregano",
-     "note": ""
-    },
-    {
-     "a": 2,
-     "u": "Tbsp",
-     "n": "dried basil",
-     "note": ""
-    },
-    {
-     "a": 0,
-     "u": "",
-     "n": "salt",
-     "note": "pink Himalayan"
-    },
-    {
-     "a": 0,
-     "u": "",
-     "n": "black pepper",
-     "note": "freshly ground"
-    },
-    {
-     "a": 0,
-     "u": "",
-     "n": "red pepper flakes",
-     "note": ""
-    },
-    {
-     "a": 1,
-     "u": "jar",
-     "n": "roasted red peppers",
-     "note": "16 oz, drained"
-    },
-    {
-     "a": 1,
-     "u": "can",
-     "n": "tomato paste",
-     "note": "6 oz can or 4.5 oz tube"
-    },
-    {
-     "a": 2,
-     "u": "",
-     "n": "fresh thyme",
-     "note": "sprigs"
-    },
-    {
-     "a": 0.33,
-     "u": "cup",
-     "n": "parmesan",
-     "note": "grated"
-    },
-    {
-     "a": 1,
-     "u": "lb",
-     "n": "rigatoni",
-     "note": "or pasta of your choice"
-    },
-    {
-     "a": 8,
-     "u": "oz",
-     "n": "burrata",
-     "note": "room temperature"
-    },
-    {
-     "a": 0,
-     "u": "",
-     "n": "fresh basil",
-     "note": "for serving"
-    }
-   ],
-   "steps": [
-    "Heat the oil in a large Dutch oven over medium-high. Cook the shallots and bell peppers, stirring, until soft, about 5 min.",
-    "Add garlic, beef, ground turkey, oregano and dried basil. Season with salt, pepper and chili flakes. Brown, breaking up the meat, about 10 min.",
-    "Meanwhile, blend the roasted red peppers and tomato paste until smooth, about 30 seconds.",
-    "Add the puree, 2 cups water and the thyme. Season, stir, cover, and cook on medium-low about 3 hours, stirring now and then.",
-    "Remove the thyme and stir in the parmesan. If the sauce is thin, simmer uncovered 20 to 30 min more.",
-    "Cook the rigatoni in salted water and drain. Toss with the sauce, then top bowls with burrata and fresh basil."
    ]
   }
  },
@@ -1354,13 +1665,73 @@
    "c": true,
    "s": "pantry"
   },
+  "burrata": {
+   "c": false,
+   "s": "dairy"
+  },
+  "chili crisp": {
+   "c": true,
+   "s": "pantry"
+  },
+  "chives": {
+   "c": false,
+   "s": "produce"
+  },
   "cottage cheese": {
+   "c": false,
+   "s": "dairy"
+  },
+  "elbow macaroni": {
+   "c": true,
+   "s": "pantry"
+  },
+  "fresh basil": {
+   "c": false,
+   "s": "produce"
+  },
+  "fresh dill": {
+   "c": false,
+   "s": "produce"
+  },
+  "fresh thyme": {
+   "c": false,
+   "s": "produce"
+  },
+  "gochugaru": {
+   "c": true,
+   "s": "spices"
+  },
+  "light cheese slices": {
+   "c": false,
+   "s": "dairy"
+  },
+  "light cream cheese": {
    "c": false,
    "s": "dairy"
   },
   "light or fat free ranch": {
    "c": true,
    "s": "pantry"
+  },
+  "mirin": {
+   "c": true,
+   "s": "pantry"
+  },
+  "red bell peppers": {
+   "c": false,
+   "s": "produce"
+  },
+  "rigatoni": {
+   "c": true,
+   "s": "pantry"
+  },
+  "roasted red peppers": {
+   "c": true,
+   "s": "pantry"
+  },
+  "salmon fillets": {
+   "c": false,
+   "s": "meat"
   },
   "sour cream": {
    "c": true,
@@ -1382,45 +1753,13 @@
    "c": true,
    "s": "pantry"
   },
-  "tortillas": {
+  "tomato paste": {
    "c": true,
    "s": "pantry"
   },
-  "fresh dill": {
-   "s": "produce",
-   "c": false
-  },
-  "salmon fillets": {
-   "s": "meat",
-   "c": false
-  },
-  "roasted red peppers": {
-   "s": "pantry",
-   "c": true
-  },
-  "tomato paste": {
-   "s": "pantry",
-   "c": true
-  },
-  "rigatoni": {
-   "s": "pantry",
-   "c": true
-  },
-  "fresh thyme": {
-   "s": "produce",
-   "c": false
-  },
-  "fresh basil": {
-   "s": "produce",
-   "c": false
-  },
-  "burrata": {
-   "s": "dairy",
-   "c": false
-  },
-  "red bell peppers": {
-   "s": "produce",
-   "c": false
+  "tortillas": {
+   "c": true,
+   "s": "pantry"
   }
  },
  "other": [
