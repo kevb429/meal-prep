@@ -636,6 +636,135 @@
     "Add the rice, chicken, sauce and green onions. Stir until coated and hot, then divide into 5 portions."
    ]
   },
+  "lasagna-alla-vodka": {
+   "ings": [
+    {
+     "a": 1,
+     "n": "lasagna noodles",
+     "note": "454g",
+     "u": "lb"
+    },
+    {
+     "a": 0.25,
+     "n": "olive oil",
+     "note": "extra-virgin, about 54g",
+     "u": "cup"
+    },
+    {
+     "a": 2,
+     "n": "shallot",
+     "note": "finely chopped",
+     "u": ""
+    },
+    {
+     "a": 8,
+     "n": "garlic",
+     "note": "finely chopped or grated",
+     "u": "clove"
+    },
+    {
+     "a": 2,
+     "n": "dried oregano",
+     "note": "",
+     "u": "tsp"
+    },
+    {
+     "a": 1,
+     "n": "tomato paste",
+     "note": "about 260g",
+     "u": "cup"
+    },
+    {
+     "a": 2,
+     "n": "red pepper flakes",
+     "note": "1 to 2 tsp",
+     "u": "tsp"
+    },
+    {
+     "a": 0.5,
+     "n": "vodka",
+     "note": "120ml",
+     "u": "cup"
+    },
+    {
+     "a": 1,
+     "n": "heavy cream",
+     "note": "or full-fat coconut milk, about 240g",
+     "u": "cup"
+    },
+    {
+     "a": 0.75,
+     "n": "pesto",
+     "note": "about 180g",
+     "u": "cup"
+    },
+    {
+     "a": 0,
+     "n": "salt",
+     "note": "pink Himalayan",
+     "u": ""
+    },
+    {
+     "a": 0,
+     "n": "black pepper",
+     "note": "freshly ground",
+     "u": ""
+    },
+    {
+     "a": 2,
+     "n": "butter",
+     "note": "salted, or ghee, 28g",
+     "u": "Tbsp"
+    },
+    {
+     "a": 0.33,
+     "n": "parmesan",
+     "note": "grated, about 33g, plus more to serve",
+     "u": "cup"
+    },
+    {
+     "a": 0.25,
+     "n": "fresh basil",
+     "note": "roughly chopped, plus more to serve",
+     "u": "cup"
+    },
+    {
+     "a": 2,
+     "n": "ricotta",
+     "note": "whole milk, about 490g",
+     "u": "cup"
+    },
+    {
+     "a": 2,
+     "n": "frozen spinach",
+     "note": "10 oz each, 567g total, thawed and squeezed dry",
+     "u": "pkg"
+    },
+    {
+     "a": 1,
+     "n": "provolone",
+     "note": "shredded, about 113g",
+     "u": "cup"
+    }
+   ],
+   "kinds": [
+    "dinner"
+   ],
+   "name": "Lasagna alla Vodka",
+   "serves": "6",
+   "src": "Cookbook page 131. Prep 20 min, cook 1 hour",
+   "steps": [
+    "Heat the oven to 350°F.",
+    "Cook the noodles in salted water until al dente. Save 1 1/2 cups of the pasta water, then drain.",
+    "Meanwhile, warm the olive oil in a large skillet over medium-low. Cook the shallots, garlic and oregano until the shallots start to soften, 3 to 5 min.",
+    "Turn to low. Stir in the tomato paste and red pepper flakes until dark red, 1 to 2 min. Add the vodka and cook 2 min.",
+    "Stir in the cream and pesto, season with salt and pepper, and melt in the butter. If it's too thick, thin with pasta water 1 Tbsp at a time. Simmer about 5 min, stir in the parmesan and basil, and take off the heat.",
+    "Spread 1/4 of the sauce in a 9x13 baking dish. Layer on noodles, half the ricotta, half the spinach and another 1/4 of the sauce.",
+    "Repeat with noodles, the rest of the ricotta and spinach, and another 1/4 of the sauce. Finish with noodles, the last of the sauce and the provolone.",
+    "Cover with foil and bake 20 min. Uncover and bake 15 to 20 min more, until bubbling and lightly golden.",
+    "Rest 10 min, then top with parmesan and basil."
+   ]
+  },
   "penne-vodka": {
    "ings": [
     {
@@ -1697,6 +1826,10 @@
    "c": false,
    "s": "produce"
   },
+  "frozen spinach": {
+   "c": false,
+   "s": "frozen"
+  },
   "gochugaru": {
    "c": true,
    "s": "spices"
@@ -1717,9 +1850,21 @@
    "c": true,
    "s": "pantry"
   },
+  "pesto": {
+   "c": true,
+   "s": "pantry"
+  },
+  "provolone": {
+   "c": false,
+   "s": "dairy"
+  },
   "red bell peppers": {
    "c": false,
    "s": "produce"
+  },
+  "ricotta": {
+   "c": false,
+   "s": "dairy"
   },
   "rigatoni": {
    "c": true,
