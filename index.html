@@ -105,17 +105,18 @@ select,input[type=text],textarea{background:var(--bg);border:1.5px solid var(--l
 
 <style>
 .deck{position:relative;height:min(290px,46vh);min-height:220px;margin:16px 0 18px}
-.sw{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:44px 20px 20px;background:var(--card);border:2px solid var(--line);border-radius:22px;overflow:hidden}
+.sw{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:44px 20px 20px;background:light-dark(#f3f7f4,#f6ecd6);color:#18221d;border:2px solid light-dark(#e2e8e4,#f6ecd6);border-radius:22px;overflow:hidden}
 .sw strong{font-family:"Young Serif",Georgia,serif;font-weight:400;font-size:32px;line-height:1.12;overflow-wrap:anywhere}
 .sw strong::first-letter{text-transform:uppercase}
 .sw .q{font-size:18px;font-weight:600}
-.sw small{color:var(--mut);font-size:14px}
-.sw.back{transform:scale(.95) translateY(14px);opacity:.55}
+.sw small{color:#56635c;font-size:14px}
+.sw.back{transform:scale(.95) translateY(14px);background:light-dark(#f9fbf9,#b9ae97);border-color:light-dark(#edf1ee,#b9ae97)}
+.sw.back>*{opacity:.45}
 .sw.top{cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;box-shadow:0 6px 20px rgba(0,0,0,.1)}
 .sw.fly{transition:transform .2s ease-out}
 .stamp{position:absolute;top:16px;padding:4px 14px;border-radius:10px;color:#fff;font-weight:700;font-size:18px;opacity:0}
-.stamp.h{left:16px;background:var(--band)}
-.stamp.n{right:16px;background:#c23f26}
+.stamp.h{right:16px;background:var(--band)}
+.stamp.n{left:16px;background:#c23f26}
 .dbtn{display:flex;gap:12px}
 .dbtn button{flex:1;min-height:58px;border:0;border-radius:16px;color:#fff;font-weight:700;font-size:17px}
 .dbtn .n{background:#c23f26}
@@ -313,23 +314,23 @@ function rDeck(chk){const P=S.pantry,left=byAisle(chk).filter(i=>!P[i.k]),done=c
  const face=it=>`<strong>${esc(it.name)}</strong><span class="q">${esc(amt(it))}${it.opt?' (optional)':''}</span><small>${esc(it.from.join(', '))}</small>`,it=left[0];
  return `<div class="cnt">${done+1}/${chk.length}</div><div class="bar"><i style="width:${done/chk.length*100}%"></i></div>
 <div class="deck">${left[1]?`<div class="sw back" aria-hidden="true">${face(left[1])}</div>`:''}<div class="sw top" id="top" data-k="${esc(it.k)}"><span class="stamp h">Have it</span><span class="stamp n">Need it</span>${face(it)}</div></div>
-<div class="dbtn"><button class="n" data-act="dneed" aria-label="Need ${esc(it.name)}">← Need it</button><button class="h" data-act="dhave" aria-label="Have ${esc(it.name)}">Have it →</button></div>
+<div class="dbtn"><button class="h" data-act="dhave" aria-label="Have ${esc(it.name)}">← Have it</button><button class="n" data-act="dneed" aria-label="Need ${esc(it.name)}">Need it →</button></div>
 <div class="dsub">${ub}${it.oth?'':`<button class="link" data-act="always" data-k="${esc(it.k)}">Always buy, don't ask</button>`}</div>`}
 function decide(v){const c=$('#top');if(!c||busy)return;busy=true;const k=c.dataset.k,f=document.activeElement&&document.activeElement.dataset.act;
- c.classList.add('fly');c.querySelector(v==='have'?'.h':'.n').style.opacity=1;c.style.transform=`translateX(${v==='have'?130:-130}%) rotate(${v==='have'?14:-14}deg)`;
+ c.classList.add('fly');c.querySelector(v==='have'?'.h':'.n').style.opacity=1;c.style.transform=`translateX(${v==='need'?130:-130}%) rotate(${v==='need'?14:-14}deg)`;
  setTimeout(()=>{busy=false;S.pantry={...S.pantry,[k]:v};hist.push(k);save('plan/pantry',S.pantry);render();
   if(f==='dneed'||f==='dhave'){const b=document.querySelector(`[data-act=${f}]`);if(b)b.focus({preventScroll:true})}},200)}
 {let c=null,x0=0,dx=0,pid;const D=$('#deck');
- const end=ok=>{if(!c)return;const e=c,d=dx;c=null;busy=false;if(ok&&Math.abs(d)>Math.min(90,e.offsetWidth*.25)&&e.isConnected){decide(d>0?'have':'need');return}
+ const end=ok=>{if(!c)return;const e=c,d=dx;c=null;busy=false;if(ok&&Math.abs(d)>Math.min(90,e.offsetWidth*.25)&&e.isConnected){decide(d>0?'need':'have');return}
   e.classList.add('fly');e.style.transform='';e.querySelectorAll('.stamp').forEach(s=>s.style.opacity=0);setTimeout(()=>{if(!busy)render()},200)};
  D.addEventListener('pointerdown',e=>{const t=e.target.closest('#top');if(!t||busy||e.button)return;c=t;x0=e.clientX;dx=0;pid=e.pointerId;busy=true;t.classList.remove('fly');try{t.setPointerCapture(pid)}catch(_){}});
- D.addEventListener('pointermove',e=>{if(!c||e.pointerId!==pid)return;dx=e.clientX-x0;c.style.transform=`translateX(${dx}px) rotate(${dx/22}deg)`;const o=Math.min(1,Math.abs(dx)/90);c.querySelector('.h').style.opacity=dx>0?o:0;c.querySelector('.n').style.opacity=dx<0?o:0});
+ D.addEventListener('pointermove',e=>{if(!c||e.pointerId!==pid)return;dx=e.clientX-x0;c.style.transform=`translateX(${dx}px) rotate(${dx/22}deg)`;const o=Math.min(1,Math.abs(dx)/90);c.querySelector('.n').style.opacity=dx>0?o:0;c.querySelector('.h').style.opacity=dx<0?o:0});
  D.addEventListener('pointerup',e=>{if(e.pointerId===pid)end(true)});D.addEventListener('pointercancel',e=>{if(e.pointerId===pid)end(false)})}
-addEventListener('keydown',e=>{if(view!=='check'||cmode!=='swipe'||e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;if(e.key==='ArrowRight')decide('have');else if(e.key==='ArrowLeft')decide('need')});
+addEventListener('keydown',e=>{if(view!=='check'||cmode!=='swipe'||e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;if(e.key==='ArrowRight')decide('need');else if(e.key==='ArrowLeft')decide('have')});
 
 function rCheck(){if(busy)return;const {chk}=lists();const P=S.pantry,sw=cmode==='swipe'&&chk.length>0;
  $('#cMode').hidden=!chk.length;document.querySelectorAll('#cMode button').forEach(b=>{const on=b.dataset.id===cmode;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
- $('#cHelp').innerHTML=sw?'Swipe right if you have it, left if you need it.':"Staples from this week's recipes. Tap <b>Have</b> to skip one, or <b>Need</b> to add it to the shopping list.";
+ $('#cHelp').innerHTML=sw?'Swipe right if you need it, left if you have it.':"Staples from this week's recipes. Tap <b>Have</b> to skip one, or <b>Need</b> to add it to the shopping list.";
  $('#deck').innerHTML=sw?rDeck(chk):'';$('#cSum').hidden=$('#checkList').hidden=sw;if(sw)return;
  const have=chk.filter(i=>P[i.k]==='have').length,need=chk.filter(i=>P[i.k]==='need').length;
  $('#cSum').innerHTML=chk.length?`<div><strong>${chk.length-have-need}</strong>left to check</div><div><strong>${have}</strong>have</div><div><strong>${need}</strong>need</div>`:'';
