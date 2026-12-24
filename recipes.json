@@ -387,6 +387,10 @@
    ]
   },
   "dan-dan-noodles": {
+   "cats": [
+    "chicken",
+    "other"
+   ],
    "ings": [
     {
      "a": 0.4583,
