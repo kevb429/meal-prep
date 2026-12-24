@@ -52,6 +52,13 @@ section{margin-bottom:30px}
 .hd h2{font-size:26px}
 .chip{font-size:14px;color:var(--mut)}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px}
+#dFind{width:100%;margin-bottom:12px;-webkit-appearance:none;appearance:none;background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px;font-size:16px}
+.cat+.cat{margin-top:18px}
+.cath{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;padding:0;margin-bottom:6px;border:0;background:none;text-align:left}
+.cath h3{font-size:20px}
+.cath .chip{flex:1}
+.cath i{flex:none;width:10px;height:10px;margin-right:6px;border:solid var(--mut);border-width:0 2px 2px 0;transform:rotate(45deg)}
+.cath[aria-expanded=false] i{transform:rotate(-45deg)}
 .rc{display:flex;gap:12px;align-items:flex-start;text-align:left;background:var(--card);border:2px solid transparent;border-radius:14px;padding:14px;min-height:72px}
 .rc .tick{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:15px;color:#fff;margin-top:1px}
 .rc.on{border-color:var(--band);background:var(--leaf)}
@@ -80,7 +87,8 @@ select,input[type=text],textarea{background:var(--bg);border:1.5px solid var(--l
 <div id="v-plan" hidden>
 <section>
 <div class="hd"><h2>Dinners</h2><span class="chip" id="dCount"></span></div>
-<div class="cards" id="dinners"></div>
+<input type="search" id="dFind" placeholder="Search dinners or ingredients" aria-label="Search dinners by name or ingredient" autocomplete="off" enterkeyhint="search">
+<div id="dinners"></div>
 </section>
 <section>
 <div class="hd"><h2>Meal preps</h2><span class="chip">Batch size multiplies the recipe</span></div>
@@ -205,6 +213,15 @@ const FR=[[0,''],[.25,'¼'],[1/3,'⅓'],[.5,'½'],[2/3,'⅔'],[.75,'¾'],[1,'']]
 const S={recipes:{},items:{},other:[],plan:{dinners:{}},pantry:{},shop:{got:{},extras:[]},edit:null};
 let db=null,view='plan',armed=null;
 
+const CATS=[['chicken','Chicken'],['pasta','Pasta'],['other','Other']],shut={};
+const setCats=r=>(Array.isArray(r.cats)?r.cats:r.cat?[r.cat]:[]).filter(c=>CATS.some(x=>x[0]===c));
+const catsOf=r=>{const s=setCats(r);if(s.length)return s;const n=(r.ings||[]).map(g=>String(g.n||'').toLowerCase()),o=[];
+ if(n.some(x=>/chicken/.test(x)&&!/broth|stock|bouillon/.test(x)))o.push('chicken');
+ if(n.some(x=>/\b(pasta|spaghetti|penne|rigatoni|macaroni|lasagna|linguine|fettuccine|orzo|ziti|gnocchi|noodles?)\b/.test(x)&&!/sauce/.test(x)))o.push('pasta');
+ return o.length?o:['other']};
+const find=(rs,q)=>{const w=key(q).split(' '),nm=r=>key(r.name),all=r=>nm(r)+' '+(r.ings||[]).map(g=>key(g.n)).join(' ');
+ const hit=rs.filter(([,r])=>w.every(x=>all(r).includes(x))),top=([,r])=>w.every(x=>nm(r).includes(x));
+ return [...hit.filter(top),...hit.filter(x=>!top(x))]};
 const key=n=>String(n||'').toLowerCase().replace(/\s+/g,' ').trim();
 function guess(k){for(const [re,s,c] of RULES) if(re.test(k)) return {s,c:!!c}; return {s:'other',c:false}}
 const info=k=>({...guess(k),...(S.items[k]||{})});
@@ -249,7 +266,10 @@ function rPlan(){
  const dn=S.plan.dinners||{},rs=sorted(),din=rs.filter(([,r])=>(r.kinds||['dinner']).includes('dinner'));
  const n=Object.keys(dn).filter(id=>S.recipes[id]).length;
  $('#dCount').textContent=n?`${n} picked`:'Pick 4 or 5';
- $('#dinners').innerHTML=din.length?din.map(([id,r])=>`<button class="rc${dn[id]?' on':''}" data-act="dinner" data-id="${esc(id)}" aria-pressed="${!!dn[id]}"><span class="tick">${dn[id]?'✓':''}</span><span><strong>${esc(r.name)}</strong><span class="s">${esc((r.ings||[]).filter(g=>info(key(g.n)).s==='meat'||info(key(g.n)).s==='produce').slice(0,3).map(g=>g.n).join(', '))}</span></span></button>`).join(''):'<div class="empty">No recipes yet. Add some on the Recipes tab.</div>';
+ const card=([id,r])=>`<button class="rc${dn[id]?' on':''}" data-act="dinner" data-id="${esc(id)}" aria-pressed="${!!dn[id]}"><span class="tick">${dn[id]?'✓':''}</span><span><strong>${esc(r.name)}</strong><span class="s">${esc((r.ings||[]).filter(g=>info(key(g.n)).s==='meat'||info(key(g.n)).s==='produce').slice(0,3).map(g=>g.n).join(', '))}</span></span></button>`;
+ const fq=$('#dFind').value.trim(),hits=fq?find(din,fq):[];
+ $('#dinners').innerHTML=fq&&din.length?(hits.length?`<div class="cards">${hits.map(card).join('')}</div>`:`<div class="empty">No dinners match "${esc(fq)}".</div>`):din.length?CATS.map(([c,l])=>{const g=din.filter(([,r])=>catsOf(r).includes(c));if(!g.length)return '';const p=g.filter(([id])=>dn[id]).length;
+  return `<div class="cat"><button class="cath" data-act="cat" data-id="${c}" aria-expanded="${!shut[c]}"><h3>${l}</h3><span class="chip">${g.length}${p?` · ${p} picked`:''}</span><i></i></button>${shut[c]?'':`<div class="cards">${g.map(card).join('')}</div>`}</div>`}).join(''):'<div class="empty">No recipes yet. Add some on the Recipes tab.</div>';
  const pr=rs.filter(([,r])=>(r.kinds||[]).includes('prep')),ot=rs.filter(([,r])=>!(r.kinds||[]).includes('prep'));
  const opts=sel=>`<option value="">No meal prep this week</option>${pr.length?`<optgroup label="Meal preps">${pr.map(([id,r])=>`<option value="${esc(id)}"${sel===id?' selected':''}>${esc(r.name)}</option>`).join('')}</optgroup>`:''}<optgroup label="Other recipes">${ot.map(([id,r])=>`<option value="${esc(id)}"${sel===id?' selected':''}>${esc(r.name)}</option>`).join('')}</optgroup>`;
  $('#preps').innerHTML=[['kevin',"Kevin's prep"],['kaylee',"Kayleigh's prep"]].map(([p,l])=>{const x=S.plan[p]||{};return `<div class="prep"><h3>${l}</h3><div class="row"><select data-prep="${p}" aria-label="${l} recipe">${opts(x.id)}</select><select data-mult="${p}" aria-label="${l} batch size">${[1,1.5,2,3].map(v=>`<option value="${v}"${(+x.m||1)===v?' selected':''}>×${v} batch</option>`).join('')}</select></div></div>`}).join('');
@@ -282,6 +302,7 @@ function openEditor(id){S.edit=id;const r=id==='new'?{name:'',kinds:['dinner'],i
  $('#editor').innerHTML=`<div class="hd"><h2>${id==='new'?'New recipe':'Edit recipe'}</h2></div>
 <label for="eName">Name</label><input type="text" id="eName" value="${esc(r.name)}" required>
 <label>Use it for</label><span class="cbx"><input type="checkbox" id="eDin"${k.includes('dinner')?' checked':''}> Dinner</span><span class="cbx"><input type="checkbox" id="ePrep"${k.includes('prep')?' checked':''}> Meal prep</span>
+<label>Dinner groups <span class="hint">Check any that fit. Leave blank to sort automatically.</span></label>${CATS.map(([c,l])=>`<span class="cbx"><input type="checkbox" id="eCat-${c}"${setCats(r).includes(c)?' checked':''}> ${l}</span>`).join('')}
 <label for="eServes">Serves <span class="hint">(optional)</span></label><input type="text" id="eServes" value="${esc(r.serves||'')}" inputmode="numeric">
 <label for="eIngs">Ingredients <span class="hint">One per line, like "2 tsp olive oil" or "3 cloves garlic, minced". Add "(optional)" at the end if needed.</span></label><textarea id="eIngs">${esc((r.ings||[]).map(unparse).join('\n'))}</textarea>
 <label for="eSteps">Steps <span class="hint">(optional, one per line)</span></label><textarea id="eSteps" style="min-height:140px">${esc((r.steps||[]).join('\n'))}</textarea>
@@ -301,7 +322,8 @@ addEventListener('hashchange',route);
 
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act,k=b.dataset.k,id=b.dataset.id;
  if(a!=='newweek'&&a!=='delr'&&a!=='odel')armed=null;
- if(a==='dinner'){const d={...(S.plan.dinners||{})};if(d[id])delete d[id];else d[id]=1;S.plan={...S.plan,dinners:d};save('plan/week',S.plan)}
+ if(a==='cat')shut[id]=!shut[id];
+ else if(a==='dinner'){const d={...(S.plan.dinners||{})};if(d[id])delete d[id];else d[id]=1;S.plan={...S.plan,dinners:d};save('plan/week',S.plan)}
  else if(a==='oinc'||a==='odec'){const o={...(S.plan.other||{})};const n=Math.max(0,(+o[id]||0)+(a==='oinc'?1:-1));if(n)o[id]=n;else delete o[id];S.plan={...S.plan,other:o};save('plan/week',S.plan)}
  else if(a==='odel'){if(armed!=='odel'+id){armed='odel'+id;b.textContent='Remove?';b.style.width='auto';b.style.fontSize='14px';return}armed=null;S.other=S.other.filter(o=>o.id!==id);save('settings/other',{items:S.other})}
  else if(a==='have'||a==='need'){const p={...S.pantry};if(p[k]===a)delete p[k];else p[k]=a;S.pantry=p;save('plan/pantry',p)}
@@ -333,6 +355,8 @@ document.addEventListener('change',e=>{const t=e.target;
  else if(t.dataset.sec){const k=t.dataset.sec;S.items={...S.items,[k]:{...info(k),s:t.value}};save('settings/items',S.items)}
  else if(t.dataset.cf){const k=t.dataset.cf;S.items={...S.items,[k]:{...info(k),c:t.checked}};save('settings/items',S.items)}});
 
+$('#dFind').addEventListener('input',rPlan);
+
 $('#addForm').addEventListener('submit',e=>{e.preventDefault();const v=$('#addIn').value.trim();if(!v)return;
  S.shop={...S.shop,extras:[...(S.shop.extras||[]),{id:Date.now().toString(36)+Math.random().toString(36).slice(2,5),t:v,got:false}]};$('#addIn').value='';save('plan/shop',S.shop);render()});
 
@@ -341,7 +365,7 @@ $('#otherForm').addEventListener('submit',e=>{e.preventDefault();const v=$('#oth
 
 $('#editor').addEventListener('submit',e=>{e.preventDefault();const name=$('#eName').value.trim();if(!name)return;
  const kinds=[];if($('#eDin').checked)kinds.push('dinner');if($('#ePrep').checked)kinds.push('prep');
- const r={...(S.edit!=='new'?S.recipes[S.edit]:{}),name,kinds,serves:$('#eServes').value.trim(),ings:$('#eIngs').value.split('\n').map(parseLine).filter(Boolean),steps:$('#eSteps').value.split('\n').map(s=>s.trim()).filter(Boolean)};
+ const r={...(S.edit!=='new'?S.recipes[S.edit]:{}),name,kinds,cat:'',cats:CATS.map(c=>c[0]).filter(c=>$('#eCat-'+c).checked),serves:$('#eServes').value.trim(),ings:$('#eIngs').value.split('\n').map(parseLine).filter(Boolean),steps:$('#eSteps').value.split('\n').map(s=>s.trim()).filter(Boolean)};
  const id=S.edit==='new'?name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)+'-'+Math.random().toString(36).slice(2,6):S.edit;
  S.recipes={...S.recipes,[id]:r};S.edit=null;save('recipes/'+id,r);render()});
 
